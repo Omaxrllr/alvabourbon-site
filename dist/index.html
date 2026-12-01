@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AlvaBourbon ��˽�����������ֵ����ݡ�">
+  <meta name="theme-color" content="#09090b">
+  <title>AlvaBourbon �� Nocturnal Archive</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="page-frame" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="������ҳ">
+      <span class="wordmark-mark" aria-hidden="true">A</span>
+      <span>AlvaBourbon</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Ŀ¼</button>
+    <nav class="main-nav" id="main-nav" aria-label="������">
+      <a href="#about">����</a>
+      <a href="#music">������</a>
+      <a href="#fragments">��Ƭ</a>
+      <button class="sound-toggle" id="ambience-toggle" type="button" aria-pressed="false" title="�л�ҳ�滷����Ч">
+        <span class="sound-dot" aria-hidden="true"></span> ��Ĭ
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A PRIVATE CABINET �� EST. MMXXVI</p>
+        <h1 id="hero-title">Alva<span>Bourbon</span></h1>
+        <p class="hero-lede">���ղ�������ҹ������Щ��δ��ɵľ��ӡ�</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#music">����������</a>
+          <a class="text-link" href="#about">��������</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="���¹��š��ɶ���õ��ĺڰװ滭���ͼ" role="img">
+        <svg viewBox="0 0 600 760" aria-hidden="true">
+          <defs>
+            <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(19)">
+              <line x1="0" y1="0" x2="0" y2="9" stroke="currentColor" stroke-width="1" opacity=".25"/>
+            </pattern>
+            <filter id="rough"><feTurbulence baseFrequency=".55" numOctaves="2" seed="7" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale=".8"/></filter>
+          </defs>
+          <path class="arch-fill" d="M75 710V285C75 126 174 38 300 38s225 88 225 247v425H75Z"/>
+          <path class="arch-line" d="M75 710V285C75 126 174 38 300 38s225 88 225 247v425"/>
+          <path class="arch-line thin" d="M103 710V294C103 151 190 68 300 68s197 83 197 226v416"/>
+          <circle class="moon" cx="300" cy="235" r="113"/>
+          <circle class="moon-hatch" cx="300" cy="235" r="113"/>
+          <path class="silhouette" d="M226 665c12-86 9-169 48-222 15-20 17-43 9-68-8-25 5-57 17-67 12 10 25 42 17 67-8 25-6 48 9 68 39 53 36 136 48 222Z"/>
+          <path class="hair" d="M274 445c-31 40-48 119-30 190m82-190c31 40 48 119 30 190M279 369c-35 43-51 96-43 152m85-152c35 43 51 96 43 152"/>
+          <g class="moth" transform="translate(300 301)">
+            <path d="M0 8C-18-25-60-35-80-6-51-2-30 12 0 24M0 8C18-25 60-35 80-6 51-2 30 12 0 24"/>
+            <path d="M0 5v46M-8 51 0 66l8-15"/>
+          </g>
+          <g class="botanical" filter="url(#rough)">
+            <path d="M84 708c70-92 67-168 44-246M104 675c31-38 50-59 88-78M121 567c-27-25-45-45-48-78M517 708c-70-92-67-168-44-246M497 675c-31-38-50-59-88-78M480 567c27-25 45-45 48-78"/>
+            <path d="M129 612c-26 3-40 17-44 41 24 1 39-10 44-41Zm-5-88c-26-3-44 6-53 28 23 7 41-1 53-28Zm350 88c26 3 40 17 44 41-24 1-39-10-44-41Zm5-88c26-3 44 6 53 28-23 7-41-1-53-28Z"/>
+            <circle cx="162" cy="606" r="13"/><circle cx="439" cy="606" r="13"/>
+          </g>
+          <path class="caption-line" d="M44 733h190m132 0h190"/>
+          <text x="300" y="740" text-anchor="middle">A �� B</text>
+        </svg>
+        <p class="art-caption">PLATE I �� THE KEEPER OF UNFINISHED SONGS</p>
+      </div>
+
+      <div class="scroll-note" aria-hidden="true">SCROLL TO UNFOLD <span></span></div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <header class="section-heading reveal">
+        <p class="eyebrow">I �� SELF-PORTRAIT IN INK</p>
+        <h2 id="about-title">����</h2>
+      </header>
+      <div class="about-grid">
+        <blockquote class="manifesto reveal">
+          <span class="dropcap">��</span>����һ�׸���Ա���һ���Ѿ���ʧ�����������ﲻ��������Ҳ���ǳ���������һ��ֻ��ҹ�￪�ŵ�˽�˵����ҡ����֡����ɡ�����һ����飬�Լ�û�ܼĳ����ţ��������ͬһ��Ŀ¼��
+          <footer>�� AlvaBourbon</footer>
+        </blockquote>
+        <div class="index-card reveal">
+          <div class="index-ornament" aria-hidden="true">?</div>
+          <dl>
+            <div><dt>����</dt><dd>Writer / Collector</dd></div>
+            <div><dt>ƫ��</dt><dd>��ѧ�����֡�ҹ����˽����</dd></div>
+            <div><dt>ɫ��</dt><dd>Obsidian �� Ivory �� Burgundy</dd></div>
+            <div><dt>�ݲ�</dt><dd id="collection-count">0 �������걾</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="music section" id="music" aria-labelledby="music-title">
+      <header class="section-heading split reveal">
+        <div>
+          <p class="eyebrow">II �� CHAMBER OF RESONANCE</p>
+          <h2 id="music-title">������</h2>
+        </div>
+        <p>�Ѹ��������ս�˽�˳�Ƭ����֪ƽ̨��ֱ��չ�����������������ӻ���Ϊ�ղ���ڱ��档</p>
+      </header>
+
+      <div class="import-panel reveal">
+        <div class="panel-title">
+          <span class="roman">ADD / 01</span>
+          <h3>����һ�׸�</h3>
+          <p>֧�� Apple Music��Spotify��YouTube��SoundCloud ����ͨ��ҳ���ӡ�</p>
+        </div>
+        <form id="song-form" novalidate>
+          <div class="form-row form-row-main">
+            <label for="song-url">�������� <span>����</span></label>
+            <div class="url-input-wrap">
+              <input id="song-url" name="url" type="url" inputmode="url" autocomplete="url" placeholder="https://music.apple.com/��" required>
+              <span class="platform-preview" id="platform-preview">LINK</span>
+            </div>
+          </div>
+          <div class="form-columns">
+            <div class="form-row">
+              <label for="song-title">����</label>
+              <input id="song-title" name="title" type="text" maxlength="80" placeholder="������ʹ�����ӱ���">
+            </div>
+            <div class="form-row">
+              <label for="song-artist">������</label>
+              <input id="song-artist" name="artist" type="text" maxlength="80" placeholder="Artist / Composer">
+            </div>
+          </div>
+          <div class="form-columns">
+            <div class="form-row">
+              <label for="song-mood">��ǩ</label>
+              <select id="song-mood" name="mood">
+                <option value="ҹ��">ҹ��</option>
+                <option value="����">����</option>
+                <option value="ʧ��">ʧ��</option>
+                <option value="����">����</option>
+                <option value="����">����</option>
+                <option value="δ����">δ����</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="song-note">˽��ע��</label>
+              <input id="song-note" name="note" type="text" maxlength="140" placeholder="�����ĸ�ҹ���ҵ��㣿">
+            </div>
+          </div>
+          <div class="form-footer">
+            <p class="form-status" id="form-status" role="status" aria-live="polite">������Ŀ�ȱ����ڵ�ǰ�������վ�����������зÿͶ��ῴ����</p>
+            <button class="button button-primary" type="submit">����ݲ�</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="catalogue-toolbar reveal">
+        <div class="catalogue-title">
+          <span>CATALOGUE</span>
+          <strong id="catalogue-count">00</strong>
+        </div>
+        <label class="search-field" for="song-search">
+          <span>�����ݲ�</span>
+          <input id="song-search" type="search" placeholder="�����������ҡ���ǩ��">
+        </label>
+        <button class="ghost-button" id="export-button" type="button">��������Ŀ¼</button>
+        <a class="ghost-button owner-publish" href="https://github.com/Omaxrllr/alvabourbon-site/edit/main/dist/content.json" target="_blank" rel="noopener noreferrer">վ������</a>
+      </div>
+
+      <div class="song-grid" id="song-grid" aria-live="polite"></div>
+
+      <div class="empty-state" id="empty-state">
+        <div class="empty-moth" aria-hidden="true">?</div>
+        <h3>��Ƭ�����ǿյ�</h3>
+        <p>ճ����һ���������ӣ�����䷿�俪ʼ������</p>
+        <button class="text-link" type="button" data-focus-import>ȥ����</button>
+      </div>
+    </section>
+
+    <section class="fragments section" id="fragments" aria-labelledby="fragments-title">
+      <header class="section-heading reveal">
+        <p class="eyebrow">III �� LOOSE LEAVES</p>
+        <h2 id="fragments-title">��Ƭ</h2>
+      </header>
+      <div class="fragment-grid">
+        <article class="fragment-card tall reveal">
+          <span class="fragment-number">NOTE �� 001</span>
+          <p>��������ʹ�����˱˴˷�յķ��䡣������һ���ţ����Ժ����練����ø��󡣡�</p>
+          <time datetime="2026">ON LOVE / 2026</time>
+        </article>
+        <article class="fragment-card image-card reveal">
+          <div class="pressed-flower" aria-hidden="true">
+            <span></span><i></i><i></i><i></i><i></i>
+          </div>
+          <span class="fragment-number">SPECIMEN �� ROSE</span>
+          <p>���б�����Ļ�������ʱ���С��ʬ�塣</p>
+        </article>
+        <article class="fragment-card reveal">
+          <span class="fragment-number">LIST �� NIGHT</span>
+          <ul>
+            <li>һ��ȴ��ִ����</li>
+            <li>�������ѭ������</li>
+            <li>�賿�ĵ������ŵĴ�</li>
+          </ul>
+          <time datetime="2026">PRIVATE INDEX</time>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" aria-label="����">
+      <div class="closing-ornament" aria-hidden="true">?</div>
+      <p>THE ARCHIVE REMAINS OPEN<br>AS LONG AS SOMETHING IS STILL UNFINISHED.</p>
+      <a class="text-link" href="#top">�ص�����</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>? <span id="year"></span> ALVABOURBON</p>
+    <p>WRITTEN IN INK �� KEPT IN SOUND</p>
+  </footer>
+
+  <template id="song-card-template">
+    <article class="song-card">
+      <div class="song-card-top">
+        <span class="song-index"></span>
+        <span class="song-platform"></span>
+        <button class="icon-button delete-song" type="button" aria-label="ɾ����Ŀ" title="ɾ����Ŀ">��</button>
+      </div>
+      <div class="song-glyph" aria-hidden="true"><span></span></div>
+      <div class="song-info">
+        <p class="song-mood"></p>
+        <h3 class="song-title"></h3>
+        <p class="song-artist"></p>
+        <p class="song-note"></p>
+      </div>
+      <div class="song-actions">
+        <button class="ghost-button play-song" type="button">չ��������</button>
+        <a class="text-link open-song" target="_blank" rel="noopener noreferrer">��ԭ����</a>
+      </div>
+      <div class="embed-shell" hidden></div>
+    </article>
+  </template>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
